@@ -1,0 +1,5 @@
+export function PageHeader({title,description,actions}:{title:string;description:string;actions?:React.ReactNode}){return <div className="mb-7 flex flex-wrap items-end justify-between gap-4"><div><h1 className="text-2xl font-bold tracking-tight">{title}</h1><p className="mt-1 text-sm text-slate-500">{description}</p></div>{actions}</div>}
+const colors:Record<string,string>={Pass:"bg-emerald-100 text-emerald-700",Fail:"bg-red-100 text-red-700",Blocked:"bg-amber-100 text-amber-700","Not Run":"bg-slate-100 text-slate-600",Critical:"bg-red-100 text-red-700",High:"bg-orange-100 text-orange-700",Medium:"bg-blue-100 text-blue-700",Low:"bg-slate-100 text-slate-600",Open:"bg-red-100 text-red-700","In Progress":"bg-blue-100 text-blue-700",Retest:"bg-amber-100 text-amber-700",Closed:"bg-emerald-100 text-emerald-700"};
+export function Badge({value}:{value:string}){return <span className={`badge ${colors[value]||"bg-slate-100"}`}>{value}</span>}
+export function Empty({text}:{text:string}){return <div className="card py-14 text-center text-sm text-slate-500">{text}</div>}
+

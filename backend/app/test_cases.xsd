@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="test_cases">
+    <xs:complexType><xs:sequence>
+      <xs:element name="test_case" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+        <xs:element name="title" type="xs:string"/>
+        <xs:element name="steps" type="xs:string"/>
+        <xs:element name="expected_result" type="xs:string"/>
+        <xs:element name="priority"><xs:simpleType><xs:restriction base="xs:string">
+          <xs:enumeration value="Low"/><xs:enumeration value="Medium"/><xs:enumeration value="High"/><xs:enumeration value="Critical"/>
+        </xs:restriction></xs:simpleType></xs:element>
+        <xs:element name="tags" type="xs:string" minOccurs="0"/>
+        <xs:element name="linked_requirement" type="xs:string" minOccurs="0"/>
+      </xs:sequence></xs:complexType></xs:element>
+    </xs:sequence></xs:complexType>
+  </xs:element>
+</xs:schema>
